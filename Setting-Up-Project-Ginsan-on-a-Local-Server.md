@@ -34,7 +34,7 @@ add the url of your local mongodb instance to the project
 change the all.js file in the env directory to resemble:
 ```
 db: process.env.MONGO_HQ || $local_db_url
-
+```
 - Start the express server: 
 ```
 npm start
