@@ -25,7 +25,3 @@ The description of the PR should contain the following headings and correspondin
 #### Screenshots (if appropriate)
 #### Questions:
 ```
-
-**Example**
-
-![](https://raw.githubusercontent.com/andela/bestpractices/master/img/git-naming.png?token=AQfa1L-zuISxiP4f7hh5ktYcV53cpzUJks5XEgsuwA%3D%3D)
