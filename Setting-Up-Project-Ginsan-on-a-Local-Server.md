@@ -1,13 +1,13 @@
 # Setting Up Project Ginsan on a Local Server
 ## Steps for Getting Project Ginsan to run locally
--   Make sure Node JS is installed in your system. To check your ruby version, use
+-   Make sure Node JS is installed in your system. To check your node version, use
 ``` 
 node -v
 ```
 - To run ginsan, it is recommended that you use ruby 2.3.0.
 - Open your terminal and navigate to the directory where you wish to have the project cloned. Clone the *Project Ginsan* repo using this command:
 ```
-git clone https://github.com/andela/workdey
+git clone https://github.com/andela/project-ginsan
 ```
 - Navigate to the *Project Ginsan* directory: 
 ```
