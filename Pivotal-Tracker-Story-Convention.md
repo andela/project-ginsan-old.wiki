@@ -126,3 +126,7 @@ Resources
 Acceptance Criteria
 1. A wiki page on Github that contains the comprehensive guide to creating Pivotal Tracker Stories
 ````
+
+Branch Name
+chore/create-github-wiki-121944512
+```
