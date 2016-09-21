@@ -31,10 +31,8 @@ use $db_name
 - Connect the db to your mongoose client
 add the url of your local mongodb instance to the project
 
-change the all.js file in the env directory to resemble:
-```
-db: process.env.MONGO_HQ || $local_db_url
-```
+create your .env file according to the .env.sample file
+
 - Start the express server: 
 ```
 npm start
