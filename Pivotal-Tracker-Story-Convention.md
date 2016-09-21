@@ -45,7 +45,7 @@ Scenario 2:
 Where necessary, the story should provide more scenarios that cover other edge cases.
 
 Branch Name
-ft-granting-offline-communication-123048761
+feature/granting-offline-communication-123048761
 ```
 
 Note: Every story title should include the word ‘should’ as opposed to ‘can’. e.g. It’s unclear whether the story “User can delete comment” is a feature or a bug. “User should be able to delete comment” or “User should not be able to delete comment” are much clearer: the former is a feature, the latter a bug.
@@ -88,7 +88,7 @@ Resources
 Attach a screenshot of the error caused by the bug if applicable.
 
 Branch Name
-fx-task-css-error-121944512
+bug/task-css-error-121944512
 ```
 
 #### Chore Story
