@@ -10,7 +10,7 @@ Example:
 
 Commit messages should be descriptive and written in imperative phrasing.
 
-Imaging that your commit message is prefixed by "If applied this commit will"
+Imagine that your commit message is prefixed by "If applied this commit will"
 
 Example
 
