@@ -17,7 +17,7 @@ cd project-ginsan
 ```
 npm install
 ```
--   **Note**: Running of the app gem may fail if you do not have a local mongo db instance. Instructions on how to install *MongoDB* can be found [here](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-14-04)
+-   **Note**: Running of the app may fail if you do not have a local mongo db instance. Instructions on how to install *MongoDB* can be found [here](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-14-04)
 
 - Make sure the mongo server is already running. This can be done using the command:
 ```
