@@ -37,6 +37,4 @@ create your .env file according to the .env.sample file
 ```
 npm start
 ```
-- Open your browser and go to *[http://localhost:3000]()* to view the local site.
-
 
