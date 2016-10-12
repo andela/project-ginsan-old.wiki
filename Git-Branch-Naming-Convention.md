@@ -3,7 +3,7 @@
 Branches created should be named using the following format:
 
 ```
-{story type}-{2-3 word summary}-{pivotal tracker id}
+{story type}/{2-3 word summary}-{pivotal tracker id}
 ```
 
 `story-type` - Indicates the context of the branch and should be one of:
