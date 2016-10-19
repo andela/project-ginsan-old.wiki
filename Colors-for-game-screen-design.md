@@ -1,0 +1,1 @@
+The colors chosen was green and yellow
