@@ -1,1 +1,1 @@
-The colors chosen was green and yellow
+The colors chosen were green and yellow
